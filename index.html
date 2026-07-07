@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>unbiased.ai — The Inference Report</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23101112'/%3E%3Cpath d='M16 7v18M9 12h14M10.5 12l-2.8 5.4a3.4 3.4 0 006.6 0L11.5 12M21.5 12l-2.8 5.4a3.4 3.4 0 006.6 0L22.5 12' stroke='%23FAFAF7' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script src="https://us-assets.i.posthog.com/static/array.js"></script>
+<script>
+  window.addEventListener('load', function(){
+    if (window.posthog && posthog.init) {
+      posthog.init('phc_wTihQBGg3xi4BCZyWEGRMeMqDk4gzbeMmYWQX7L2bZGn', {
+        api_host: 'https://us.i.posthog.com',
+        defaults: '2025-05-24',
+        person_profiles: 'identified_only'
+      });
+      posthog.register({ variant: 'r2c-inference-report', product: 'unbiased' });
+    }
+  });
+</script>
 
 <meta name="description" content="Bring your own OpenAI and Anthropic keys. We pass them through faithfully, run Pareto in shadow on your real traffic, and hand you verified, quality-preserving savings — including where Pareto loses.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -557,10 +570,10 @@ h1.lead em{font-style:italic}
 </footer>
 
 <script>
-  // ---- Waitlist capture -------------------------------------------------
-  // TODO: set WAITLIST_ENDPOINT to the real collector URL before launch.
-  // Expected contract: POST JSON {email, source:"unbiased.ai", ts} -> 2xx on success.
-  const WAITLIST_ENDPOINT = '';
+  // ---- Waitlist capture -> PostHog (project: Unbiased / 501667) ---------
+  // Success is only shown on a confirmed 2xx from the capture endpoint.
+  const PH_KEY = 'phc_wTihQBGg3xi4BCZyWEGRMeMqDk4gzbeMmYWQX7L2bZGn';
+  const WAITLIST_ENDPOINT = 'https://us.i.posthog.com/i/v0/e/';
 
   const LS_KEY = 'unbiased_waitlist';
   const sec = document.getElementById('waitlist');
@@ -607,7 +620,19 @@ h1.lead em{font-style:italic}
         const res = await fetch(WAITLIST_ENDPOINT, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email, source: 'unbiased.ai', ts: new Date().toISOString() })
+          body: JSON.stringify({
+            api_key: PH_KEY,
+            event: 'waitlist_signup',
+            distinct_id: (window.posthog && posthog.get_distinct_id) ? posthog.get_distinct_id() : email,
+            properties: {
+              email: email,
+              source: 'unbiased.ai',
+              variant: 'r2c-inference-report',
+              $current_url: location.href,
+              $set: { email: email }
+            },
+            timestamp: new Date().toISOString()
+          })
         });
         delivered = res.ok;
       } catch (e) { delivered = false; }
