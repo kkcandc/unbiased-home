@@ -1,0 +1,134 @@
+{
+  "checkedAt": "2026-07-07",
+  "unit": "USD per 1M tokens",
+  "entries": [
+    {
+      "provider": "OpenAI",
+      "model": "gpt-5.5",
+      "inPerM": 5.00,
+      "outPerM": 30.00,
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+      "note": "Flagship, standard tier, short context"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-5.4",
+      "inPerM": 2.50,
+      "outPerM": 15.00,
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+      "note": "Standard tier"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-5.4-mini",
+      "inPerM": 0.75,
+      "outPerM": 4.50,
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+      "note": "Value tier"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-5.4-nano",
+      "inPerM": 0.20,
+      "outPerM": 1.25,
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+      "note": "Cheapest tier"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Fable 5",
+      "inPerM": 10.00,
+      "outPerM": 50.00,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "note": "Flagship"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Opus 4.8",
+      "inPerM": 5.00,
+      "outPerM": 25.00,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "note": ""
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Sonnet 5",
+      "inPerM": 2.00,
+      "outPerM": 10.00,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "note": "Introductory pricing through 2026-08-31; becomes $3/$15 on 2026-09-01"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Haiku 4.5",
+      "inPerM": 1.00,
+      "outPerM": 5.00,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "note": "Value tier"
+    },
+    {
+      "provider": "Google",
+      "model": "Gemini 3.1 Pro Preview",
+      "inPerM": 2.00,
+      "outPerM": 12.00,
+      "sourceUrl": "https://ai.google.dev/pricing",
+      "note": "Prompts <=200k tokens; >200k = $4.00 in / $18.00 out"
+    },
+    {
+      "provider": "Google",
+      "model": "Gemini 3.5 Flash",
+      "inPerM": 1.50,
+      "outPerM": 9.00,
+      "sourceUrl": "https://ai.google.dev/pricing",
+      "note": ""
+    },
+    {
+      "provider": "Google",
+      "model": "Gemini 3 Flash Preview",
+      "inPerM": 0.50,
+      "outPerM": 3.00,
+      "sourceUrl": "https://ai.google.dev/pricing",
+      "note": "Text/image/video input; audio input $1.00"
+    },
+    {
+      "provider": "Google",
+      "model": "Gemini 3.1 Flash-Lite",
+      "inPerM": 0.25,
+      "outPerM": 1.50,
+      "sourceUrl": "https://ai.google.dev/pricing",
+      "note": "Text/image/video input; audio input $0.50"
+    },
+    {
+      "provider": "xAI",
+      "model": "grok-4.3",
+      "inPerM": 1.25,
+      "outPerM": 2.50,
+      "sourceUrl": "https://docs.x.ai/docs/models",
+      "note": "Flagship"
+    },
+    {
+      "provider": "xAI",
+      "model": "grok-build-0.1",
+      "inPerM": 1.00,
+      "outPerM": 2.00,
+      "sourceUrl": "https://docs.x.ai/docs/models",
+      "note": ""
+    },
+    {
+      "provider": "DeepSeek",
+      "model": "deepseek-v4-pro",
+      "inPerM": 0.435,
+      "outPerM": 0.87,
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+      "note": "Input = cache miss; cache hit $0.003625"
+    },
+    {
+      "provider": "DeepSeek",
+      "model": "deepseek-v4-flash",
+      "inPerM": 0.14,
+      "outPerM": 0.28,
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+      "note": "Input = cache miss; cache hit $0.0028; deepseek-chat/reasoner legacy aliases deprecated 2026-07-24"
+    }
+  ]
+}

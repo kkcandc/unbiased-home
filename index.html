@@ -64,7 +64,7 @@ a{color:inherit}
 
 /* ---------- Masthead (minimal) ---------- */
 .masthead{position:sticky;top:0;z-index:10;background:rgba(18,17,13,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.mast-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.mast-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
 .logo{font-family:var(--serif);font-weight:600;font-size:24px;letter-spacing:-.4px;line-height:1}
 .logo .dot{color:var(--accent)}
 .btn{background:var(--ink);color:var(--bg);border:none;font-family:var(--sans);font-weight:600;font-size:13.5px;letter-spacing:.01em;padding:10px 18px;border-radius:100px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none}
@@ -180,6 +180,7 @@ h2.head em{font-style:italic}
 .colophon{padding:26px 0 34px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;line-height:1.6}
 .colophon a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(123,199,157,.35);font-weight:600}
 .colophon .mono{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase}
+.colo-links{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 16px;padding-top:6px;border-top:1px solid var(--line);margin-top:4px}
 </style>
 </head>
 <body>
@@ -276,7 +277,7 @@ h2.head em{font-style:italic}
       </div>
       <div class="step">
         <div class="s-no">Step 2</div>
-        <div class="s-hd">Pareto &mdash; our router &mdash; runs in shadow.</div>
+        <div class="s-hd">Pareto &mdash; our model &mdash; runs in shadow.</div>
         <p>It re-runs a sample of your real requests <b>async, off the production path</b>. Users never see it.</p>
       </div>
       <div class="step">
@@ -336,6 +337,13 @@ h2.head em{font-style:italic}
 <footer class="wrap colophon">
   <span>unbiased.ai &middot; a Circuit &amp; Chisel company &middot; independent &mdash; no vendor pays for placement.</span>
   <span class="mono">Run &#8470;000 &middot; 07.02.26 &middot; <a href="https://bougie-atxp.github.io/unbiased-contest/">blind ledger &#8470;001&ndash;005 &nearr;</a></span>
+  <nav class="colo-links" aria-label="More from unbiased.ai">
+    <a href="fable/">Fable 5 pricing</a>
+    <a href="api-pricing/">API pricing</a>
+    <a href="ai-gateway/">AI gateway</a>
+    <a href="openrouter-alternative/">OpenRouter alternative</a>
+    <a href="cheapest-llm-api/">Cheapest LLM API</a>
+  </nav>
 </footer>
 
 <script>
