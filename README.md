@@ -19,11 +19,11 @@ Pages reference only `../assets/receipts.js`, Google Fonts, PostHog, and gtag �
 
 ## Deploying to unbiased.ai
 
-Currently live on GitHub Pages: https://bougie-atxp.github.io/unbiased-home/
+Currently live on GitHub Pages: https://circuitandchisel.github.io/unbiased-home/
 
 To serve at the apex domain, either:
 
-1. **Keep GitHub Pages**: add a file named `CNAME` containing `unbiased.ai` to the repo root, then in DNS point `unbiased.ai` A records at GitHub Pages (185.199.108.153 / .109. / .110. / .111.) and `www` CNAME at `bougie-atxp.github.io`. Enable "Enforce HTTPS" in repo Settings → Pages.
+1. **Keep GitHub Pages**: add a file named `CNAME` containing `unbiased.ai` to the repo root, then in DNS point `unbiased.ai` A records at GitHub Pages (185.199.108.153 / .109. / .110. / .111.) and `www` CNAME at `circuitandchisel.github.io`. Enable "Enforce HTTPS" in repo Settings → Pages.
 2. **Any static host** (Cloudflare Pages, S3+CloudFront, nginx): copy the tree as-is. Directory-index serving (`/fable/` → `/fable/index.html`) is the only requirement.
 
 Canonical URLs in the pages already point at `https://unbiased.ai/<slug>/`.
