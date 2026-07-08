@@ -1,0 +1,19 @@
+# unbiased.ai
+
+> unbiased.ai helps companies stop overpaying for AI. Bring your own OpenAI/Anthropic keys; we proxy them faithfully, run comparisons against your real traffic in shadow mode, and show you the difference in output and price — before you pay anything. Priced per token at about half frontier price. Independent — no vendor pays for placement.
+
+## Pages
+
+- [Home](https://unbiased.ai/): Send us your AI bill, we'll show you the difference. Waitlist open; live July 15, 2026.
+- [Fable 5 pricing](https://unbiased.ai/fable/): Fable 5 is API-only as of July 7, 2026 at $10/$50 per Mtok. What to keep, what to move.
+- [Is Fable 5 worth it?](https://unbiased.ai/is-fable-5-worth-it/): Unartificial Ep. 3 verdict — the 5-prompts-in-100 rule, KEEP/MOVE/PILOT framework.
+- [API pricing](https://unbiased.ai/api-pricing/): OpenAI, Anthropic & Google list prices, July 2026, with receipts.
+- [AI gateway](https://unbiased.ai/ai-gateway/): The gateway that shows you what the other model would have said.
+- [OpenRouter alternative](https://unbiased.ai/openrouter-alternative/): Keep your provider, see both answers.
+- [Cheapest LLM API](https://unbiased.ai/cheapest-llm-api/): Cheap without the catch — every claim ships with a reproducible receipt.
+
+## Facts
+
+- Company: Circuit & Chisel Inc. Product live July 15, 2026 (waitlist now).
+- Anthropic list prices (checked 2026-07-07): Fable 5 $10/$50 per Mtok; Opus 4.8 $5/$25; Sonnet 5 $2/$10 intro; Haiku 4.5 $1/$5.
+- Contact: hello@unbiased.ai

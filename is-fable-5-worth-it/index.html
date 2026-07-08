@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is Fable 5 worth it? The 5-prompts-in-100 verdict | unbiased.ai</title>
+<meta name="description" content="Is Fable 5 worth $10/$50 per Mtok? Unartificial Ep. 3 puts it to the test: a blind head-to-head against cheaper models, an honest exit interview, and a KEEP / MOVE / PILOT verdict for your own workload.">
+<link rel="canonical" href="https://unbiased.ai/is-fable-5-worth-it/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23101112'/%3E%3Cpath d='M16 7v18M9 12h14M10.5 12l-2.8 5.4a3.4 3.4 0 006.6 0L11.5 12M21.5 12l-2.8 5.4a3.4 3.4 0 006.6 0L22.5 12' stroke='%23FAFAF7' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script src="https://us-assets.i.posthog.com/static/array.js"></script>
+<script>
+  window.addEventListener('load', function(){
+    if (window.posthog && posthog.init) {
+      posthog.init('phc_wTihQBGg3xi4BCZyWEGRMeMqDk4gzbeMmYWQX7L2bZGn', {
+        api_host: 'https://us.i.posthog.com',
+        defaults: '2025-05-24',
+        person_profiles: 'identified_only'
+      });
+      posthog.register({ variant: 'seo-fable-worth-it', product: 'unbiased' });
+    }
+  });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6V6GYFE5SE"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6V6GYFE5SE');gtag('config','AW-17949670161');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap">
+<style>
+:root{
+  --bg:#12110D;
+  --bg2:#171610;
+  --card:#1B1A15;
+  --ink:#F2EFE4;
+  --body:#C9C4B4;
+  --muted:#8B8677;
+  --line:#2C2A22;
+  --line-strong:#4A473B;
+  --accent:#7BC79D;
+  --accent-deep:#4FAE7E;
+  --accent-soft:rgba(123,199,157,.12);
+  --warn:#E0A05C;
+  --warn-soft:rgba(224,160,92,.12);
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:clip;
+}
+.serif{font-family:var(--serif)}
+.mono{font-family:var(--mono)}
+.num{font-variant-numeric:tabular-nums}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+@media (min-width:900px){.wrap{padding:0 48px}}
+
+/* ---------- Masthead (minimal) ---------- */
+.masthead{position:sticky;top:0;z-index:10;background:rgba(18,17,13,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.mast-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.logo{font-family:var(--serif);font-weight:600;font-size:24px;letter-spacing:-.4px;line-height:1}
+.logo a{text-decoration:none}
+.logo .dot{color:var(--accent)}
+.btn{background:var(--ink);color:var(--bg);border:none;font-family:var(--sans);font-weight:600;font-size:13.5px;letter-spacing:.01em;padding:10px 18px;border-radius:100px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;min-height:44px}
+.btn .arw{font-size:14px;line-height:1}
+.btn.btn-accent{background:var(--accent-deep);color:#0D120E}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---------- Hero ---------- */
+.hero{min-height:calc(100svh - 70px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:64px 24px 96px;position:relative}
+.giant{font-family:var(--serif);font-weight:500;font-size:clamp(120px,26vw,260px);line-height:.95;letter-spacing:-.04em;color:var(--ink);font-variant-numeric:tabular-nums}
+.giant .x{color:var(--accent);font-size:.62em;font-style:italic}
+h1.lp-h1{font-family:var(--serif);font-weight:500;font-size:clamp(32px,6.4vw,60px);line-height:1.08;letter-spacing:-.03em;margin:0;color:var(--ink);max-width:820px}
+h1.lp-h1 em{font-style:italic;color:var(--body)}
+h1.gsub{font-family:var(--serif);font-weight:500;font-size:clamp(22px,3.6vw,34px);line-height:1.15;letter-spacing:-.4px;margin:6px 0 0;color:var(--ink);max-width:640px}
+h1.gsub em{font-style:italic;color:var(--body)}
+.hero .one{font-size:clamp(15px,1.9vw,17px);color:var(--body);line-height:1.55;max-width:520px;margin:18px 0 0}
+.hero .one b{color:var(--ink);font-weight:600}
+.hero-cta{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:30px}
+.btn-lg{font-size:15.5px;padding:15px 30px;border-radius:100px}
+.hero-cta .note{font-size:12px;color:var(--muted)}
+.cue{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:12px;color:var(--muted);text-decoration:none;letter-spacing:.04em}
+.cue .dn{display:block;font-size:15px;margin-top:2px;animation:drift 2.4s ease-in-out infinite}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+@media (prefers-reduced-motion:reduce){.cue .dn{animation:none}}
+
+/* ---------- Section scaffolding ---------- */
+section.block{padding:88px 0;border-top:1px solid var(--line)}
+.kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 14px;text-align:center}
+h2.head{font-family:var(--serif);font-weight:500;font-size:clamp(28px,4.6vw,44px);letter-spacing:-.6px;line-height:1.08;margin:0 0 12px;text-align:center}
+h2.head em{font-style:italic}
+.sub{font-size:15px;color:var(--body);line-height:1.6;max-width:520px;margin:0 auto;text-align:center}
+.sub b{color:var(--ink);font-weight:600}
+
+/* ---------- Run chart (for per-page evidence sections) ---------- */
+.pricepair{display:flex;justify-content:center;align-items:stretch;gap:0;margin:44px auto 40px;max-width:720px}
+.pp{flex:1;text-align:center;padding:0 18px}
+.pp + .pp{border-left:1px solid var(--line-strong)}
+.pp .v{font-family:var(--serif);font-size:clamp(38px,7vw,72px);font-weight:500;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.pp.cheap .v{color:var(--accent)}
+.pp .l{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:10px}
+@media (max-width:480px){.pp{padding:0 8px}.pp .v{font-size:clamp(26px,8.5vw,38px)}.pp .l{font-size:9.5px;letter-spacing:.1em}}
+.chart{max-width:720px;margin:0 auto}
+.mrow{display:grid;grid-template-columns:minmax(140px,200px) 1fr;gap:6px 18px;padding:13px 0 12px;border-top:1px solid var(--line);align-items:center}
+.mrow.first{border-top:1.5px solid var(--ink)}
+.mrow:last-of-type{border-bottom:1px solid var(--line)}
+.mrow .m-name{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:-.2px;line-height:1.15}
+.mrow .m-meta{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-top:3px;font-variant-numeric:tabular-nums}
+.mrow .m-meta b{color:var(--body);font-weight:600}
+.bt{height:9px;border-radius:2px;position:relative;background:rgba(242,239,228,.05)}
+.bt i{display:block;height:100%;border-radius:2px;min-width:3px}
+.bt .v{position:absolute;top:-4px;font-family:var(--mono);font-size:11px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bt .v.in{left:auto;right:8px;color:var(--ink)}
+@media (max-width:640px){
+  .mrow{grid-template-columns:1fr}
+  .bt{margin-top:4px}
+}
+.finding{max-width:720px;margin:26px auto 0;text-align:center;font-family:var(--serif);font-size:clamp(17px,2.4vw,21px);line-height:1.5;color:var(--body)}
+.finding b{color:var(--ink);font-weight:600}
+.keepnote{max-width:680px;margin:16px auto 0;text-align:center;font-family:var(--serif);font-style:italic;font-size:15px;line-height:1.6;color:var(--body)}
+.keepnote b{color:var(--ink);font-weight:600;font-style:normal}
+.dnfline{max-width:720px;margin:18px auto 0;font-size:12px;color:var(--muted);line-height:1.65;text-align:center}
+.dnfline a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(123,199,157,.35);font-weight:600}
+
+/* ---------- How it works ---------- */
+.steps{display:grid;grid-template-columns:1fr;gap:20px;max-width:900px;margin:44px auto 0}
+@media (min-width:820px){.steps{grid-template-columns:repeat(3,1fr);gap:28px}}
+.step{border-top:1.5px solid var(--ink);padding-top:16px;text-align:left}
+.step .s-no{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--muted)}
+.step .s-hd{font-family:var(--serif);font-size:20px;font-weight:600;letter-spacing:-.2px;margin:6px 0 6px}
+.step p{margin:0;font-size:13.5px;line-height:1.6;color:var(--body)}
+.step p b{color:var(--ink);font-weight:600}
+.verdictstrip{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:40px auto 0;max-width:900px}
+.vs{border:1px solid var(--line-strong);border-radius:6px;background:var(--card);padding:12px 16px;font-size:12.5px;color:var(--body);display:flex;align-items:center;gap:10px;line-height:1.4}
+.vs b{font-family:var(--mono);font-size:11px;letter-spacing:.12em;font-weight:700}
+.vs.move b{color:var(--accent)}
+.vs.shadow b{color:var(--warn)}
+.vs.keep b{color:var(--ink)}
+
+/* ---------- Carousel: receipts ---------- */
+.receipts[hidden]{display:none}
+.chiprow{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;margin:32px -2px 0;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.chip{flex:0 0 auto;background:var(--card);border:1px solid var(--line-strong);border-radius:100px;color:var(--body);font-family:var(--sans);font-weight:600;font-size:12.5px;padding:12px 16px;min-height:44px;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent-deep);color:var(--ink)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.car-prompt{margin:20px 0 0;font-family:var(--serif);font-style:italic;font-size:15px;line-height:1.6;color:var(--body);text-align:left}
+.pairgrid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:16px}
+@media (min-width:640px){.pairgrid{grid-template-columns:1fr 1fr}}
+.ans{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:16px 18px;text-align:left}
+.ans-hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:10px}
+.ans-hd .role{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.ans-hd .m{font-family:var(--serif);font-size:16px;font-weight:600;letter-spacing:-.2px}
+.pill{font-family:var(--mono);font-size:11px;padding:3px 9px;border-radius:100px;border:1px solid var(--line-strong);color:var(--body);font-variant-numeric:tabular-nums}
+.pill.cost{color:var(--accent);border-color:rgba(123,199,157,.4)}
+.ans-body{margin:0;font-family:var(--mono);font-size:12px;line-height:1.65;color:var(--body);white-space:pre-wrap;word-break:break-word;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:14;overflow:hidden}
+.ans.open .ans-body{display:block;-webkit-line-clamp:unset;overflow:visible}
+.more{margin-top:10px;background:none;border:none;border-bottom:1px solid rgba(123,199,157,.35);color:var(--accent);font-family:var(--sans);font-weight:600;font-size:12px;padding:8px 0;cursor:pointer;min-height:44px}
+.more:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.car-foot{margin-top:22px;font-size:11.5px;color:var(--muted);line-height:1.7;text-align:center}
+
+/* ---------- Waitlist ---------- */
+.waitlist .wl-box{max-width:680px;margin:0 auto;text-align:center}
+.wl-form{display:flex;flex-direction:column;gap:10px;max-width:420px;margin:34px auto 0}
+.wl-form input,.wl-form select{width:100%;background:var(--card);border:1px solid var(--line-strong);border-radius:100px;color:var(--ink);font-family:var(--sans);font-size:15px;padding:14px 20px;min-height:48px}
+.wl-form input::placeholder{color:var(--muted)}
+.wl-form select{appearance:none;-webkit-appearance:none;color:var(--body);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238B8677' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center;padding-right:40px}
+.wl-form input:focus,.wl-form select:focus{border-color:var(--accent-deep)}
+.wl-form input:focus-visible,.wl-form select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wl-form .btn{font-size:15px;padding:14px 26px;justify-content:center;min-height:48px}
+.wl-micro{margin-top:18px;font-size:12px;color:var(--muted);line-height:1.7}
+.wl-micro b{color:var(--body);font-weight:600}
+.wl-alt{margin-top:8px;font-size:12px;color:var(--muted)}
+.wl-alt a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(123,199,157,.35)}
+.wl-success{display:none;max-width:500px;margin:34px auto 0;border:1px solid rgba(123,199,157,.4);background:var(--accent-soft);border-radius:10px;padding:20px 22px;text-align:center}
+.wl-success .big{font-family:var(--serif);font-size:21px;font-weight:600;color:var(--accent);margin-bottom:5px}
+.wl-success p{margin:0;font-size:13px;color:var(--body);line-height:1.55}
+.wl-error{display:none;margin-top:10px;font-size:12.5px;color:var(--warn)}
+.wl-note{display:none;max-width:500px;margin:12px auto 0;padding:12px 16px;border:1px solid var(--line-strong);border-radius:8px;background:var(--bg2);font-size:12.5px;color:var(--body);line-height:1.55;text-align:left}
+.wl-note a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(123,199,157,.35)}
+.waitlist.done .wl-form{display:none}
+.waitlist.done .wl-success{display:block}
+
+/* ---------- Pricing band + savings ---------- */
+.band{background:#0D0C09;border-top:1px solid var(--line);padding:72px 0;position:relative;overflow:hidden}
+.band::before{content:"";position:absolute;right:-140px;top:-200px;width:560px;height:460px;background:radial-gradient(closest-side,rgba(79,174,126,.18),transparent 70%);pointer-events:none}
+.band .inner{position:relative;max-width:560px;margin:0 auto;text-align:center}
+.band .b-line{font-family:var(--serif);font-size:clamp(20px,3vw,26px);line-height:1.35;letter-spacing:-.2px;color:var(--ink)}
+.band .b-line b{color:var(--accent);font-weight:600}
+.ledger-mini{border:1px solid var(--line);border-radius:8px;background:rgba(242,239,228,.02);font-family:var(--mono);font-size:12px;padding:16px 20px;margin:28px auto 0;max-width:420px;text-align:left}
+.ledger-mini .row{display:flex;justify-content:space-between;gap:12px;padding:4px 0;color:var(--body)}
+.ledger-mini .row .val{color:var(--ink);font-variant-numeric:tabular-nums}
+.ledger-mini .row .val.free{color:var(--accent);font-weight:600}
+.ledger-mini .div{height:1px;background:var(--line);margin:8px 0}
+.band .b-sub{font-size:13px;color:var(--muted);margin-top:22px;line-height:1.6}
+.band .b-sub b{color:var(--body);font-weight:600}
+.calc{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:34px}
+.calc label{font-size:12.5px;color:var(--body)}
+.calc input{width:160px;background:var(--card);border:1px solid var(--line-strong);border-radius:100px;color:var(--ink);font-family:var(--mono);font-size:15px;padding:12px 18px;min-height:48px;font-variant-numeric:tabular-nums}
+.calc input::placeholder{color:var(--muted)}
+.calc input:focus{border-color:var(--accent-deep)}
+.calc input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.calc-out{display:none;max-width:520px;margin:20px auto 0;font-family:var(--serif);font-size:16.5px;line-height:1.55;color:var(--body)}
+.calc-out b{color:var(--accent);font-weight:600}
+.calc-out.on{display:block}
+
+/* ---------- Colophon ---------- */
+.colophon{padding:26px 0 34px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;line-height:1.6}
+.colophon a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(123,199,157,.35);font-weight:600}
+.colophon .mono{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase}
+.colo-links{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 16px;padding-top:6px;border-top:1px solid var(--line);margin-top:4px}
+</style>
+<style>
+/* ---------- lp-fable page additions ---------- */
+.pricetable{max-width:640px;margin:44px auto 0}
+.pt-head{display:grid;grid-template-columns:1fr 82px 82px;gap:18px;padding:0 0 10px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.pt-head span:nth-child(2),.pt-head span:nth-child(3){text-align:right}
+.pt-row{display:grid;grid-template-columns:1fr 82px 82px;gap:2px 18px;align-items:baseline;padding:13px 0 12px;border-top:1px solid var(--line)}
+.pt-row.first{border-top:1.5px solid var(--ink)}
+.pt-row:last-of-type{border-bottom:1px solid var(--line)}
+.pt-name{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:-.2px;line-height:1.15}
+.pt-note{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.5}
+.pt-cell{font-family:var(--mono);font-size:14px;text-align:right;font-variant-numeric:tabular-nums;color:var(--body)}
+.pt-row.hot .pt-name{color:var(--ink)}
+.pt-row.hot .pt-cell{color:var(--warn);font-weight:600}
+.pt-src{max-width:640px;margin:14px auto 0;text-align:center;font-size:11.5px;color:var(--muted);line-height:1.6}
+.pt-src b{color:var(--body);font-weight:600}
+@media (max-width:480px){
+  .pt-head{grid-template-columns:1fr 64px 64px;gap:10px}
+  .pt-row{grid-template-columns:1fr 64px 64px;gap:2px 10px}
+  .pt-cell{font-size:12.5px}
+}
+.ncf{max-width:620px;margin:34px auto 0;text-align:center}
+.ncf p{font-family:var(--serif);font-size:clamp(17px,2.4vw,20px);line-height:1.6;color:var(--body);margin:0 0 18px}
+.ncf p:last-child{margin-bottom:0}
+.ncf p b{color:var(--ink);font-weight:600}
+.midcta{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:34px}
+.midcta .note{font-size:12px;color:var(--muted)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"VideoObject","name":"Fable 5 Leaves Your Subscription Today. You Only Ever Needed It for 5 Prompts in 100 | Episode 3",
+  "description":"Unartificial Ep. 3: Fable 5's subscription exit interview, a blind head-to-head against cheaper models, and the verdict on which work still earns $10/$50 per Mtok.",
+  "uploadDate":"2026-07-07","duration":"PT37M6S",
+  "embedUrl":"https://www.youtube.com/embed/c0jWoPHUjS8",
+  "contentUrl":"https://www.youtube.com/watch?v=c0jWoPHUjS8",
+  "thumbnailUrl":"https://i.ytimg.com/vi/c0jWoPHUjS8/hqdefault.jpg",
+  "publisher":{"@type":"Organization","name":"Unartificial"}},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"Is Fable 5 worth $10/$50 per million tokens?",
+   "acceptedAnswer":{"@type":"Answer","text":"For a small share of work, yes. Unartificial's Episode 3 verdict: most teams only ever needed it for about 5 prompts in 100 — long-horizon, multi-stage work where a failed retry costs more than the price gap. The other 95 are where your bill lives. The honest answer is per-workload, decided on receipts, not vibes."}},
+  {"@type":"Question","name":"Did Fable 5 leave Claude subscriptions permanently?",
+   "acceptedAnswer":{"@type":"Answer","text":"Anthropic says no — it has said it plans to return Fable to subscriptions when capacity allows. As of July 8, 2026, Fable 5 is API-only: metered per token at $10 in / $50 out per Mtok, on no subscription plan."}},
+  {"@type":"Question","name":"Is there a cheaper Fable 5?",
+   "acceptedAnswer":{"@type":"Answer","text":"No. Anyone selling a cheaper Fable is selling something else — resold quota, a mystery key, or a different model wearing the name. The honest move is deciding which of your work still needs Fable and moving the rest, with proof."}},
+  {"@type":"Question","name":"How much does Fable 5 cost compared to Opus, Sonnet and Haiku?",
+   "acceptedAnswer":{"@type":"Answer","text":"List prices checked July 7, 2026: Fable 5 $10/$50 per Mtok (in/out), Opus 4.8 $5/$25, Sonnet 5 $2/$10 (intro through Aug 31), Haiku 4.5 $1/$5. Fable sits at 2x Opus."}}
+ ]}
+]}
+</script>
+</head>
+<body>
+
+<!-- ============ MASTHEAD ============ -->
+<header class="masthead">
+  <div class="wrap mast-row">
+    <div class="logo"><a href="../">unbiased<span class="dot">.ai</span></a></div>
+    <a class="btn" href="#waitlist">Join the waitlist <span class="arw">&rarr;</span></a>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <h1 class="lp-h1">Is Fable 5 <em>worth it?</em></h1>
+  <p class="one">The Episode 3 verdict: most teams only ever needed it for <b>about 5 prompts in 100</b>. At <b>$10 in / $50 out per Mtok</b>, the other 95 are where your bill lives. Watch the head-to-head, then get your own verdict.</p>
+  <div class="hero-cta">
+    <a class="btn btn-accent btn-lg" href="#waitlist">Join the waitlist <span class="arw">&rarr;</span></a>
+    <span class="note">Free &middot; join before July 15, get $50 in credits when we open</span>
+    <span class="note">List price checked July 7, 2026 &mdash; Anthropic pricing page &middot; <a href="#menu">full menu below</a></span>
+  </div>
+</section>
+
+<!-- ============ PAGE SECTIONS (per-page content goes here) ============ -->
+<!-- ============ EPISODE ============ -->
+<section class="block" id="episode">
+  <div class="wrap">
+    <p class="kicker">Unartificial &middot; Episode 3 &middot; July 7, 2026</p>
+    <h2 class="head">The exit <em>interview.</em></h2>
+    <p class="sub">The day Fable 5 left Claude subscriptions, Louis Amira and David Thomas Tao gave it the honest send-off: a blind head-to-head where the most expensive model on the menu and a much cheaper one do the same job &mdash; and you guess which is which &mdash; then a straight answer on where Fable genuinely earns its price.</p>
+    <div style="position:relative;padding-top:56.25%;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card);">
+      <iframe src="https://www.youtube.com/embed/c0jWoPHUjS8" title="Fable 5 Leaves Your Subscription Today | Unartificial Episode 3" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+    </div>
+    <p class="pt-src" style="margin-top:12px;">Anthropic has said the subscription exit isn&rsquo;t permanent &mdash; Fable returns to plans when capacity allows. Until then, it&rsquo;s metered, and the worth-it question is live.</p>
+  </div>
+</section>
+
+<!-- ============ VERDICT ============ -->
+<section class="block" id="verdict">
+  <div class="wrap">
+    <p class="kicker">The framework</p>
+    <h2 class="head">KEEP &middot; MOVE &middot; <em>PILOT.</em></h2>
+    <p class="sub">Per workload, not per vibe. The episode&rsquo;s framework for the day after the subscription ends:</p>
+    <div class="ncf">
+      <p><b>KEEP</b> &mdash; the ~5 in 100: long-horizon, multi-stage work where a failed retry costs more than the price gap. If Fable saves you a day of unwinding a cheaper model&rsquo;s mistake, it&rsquo;s cheap at 2&times; Opus.</p>
+      <p><b>MOVE</b> &mdash; the grilled-cheese work: drafts, summaries, everyday code, bulk transforms. When outputs tie &mdash; and they tie far more often than the pricing menu implies &mdash; the only real difference is the bill.</p>
+      <p><b>PILOT</b> &mdash; the middle you can&rsquo;t call from the couch. Don&rsquo;t argue about it in Slack; run it in shadow and let the receipts decide.</p>
+    </div>
+    <div class="midcta">
+      <a class="btn btn-accent btn-lg" href="#waitlist">Get your verdict &mdash; send us your AI bill <span class="arw">&rarr;</span></a>
+      <span class="note">Keep your provider &middot; we compare your real traffic and show you the difference</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="block" id="faq">
+  <div class="wrap">
+    <p class="kicker">Straight answers</p>
+    <h2 class="head">Asked &amp; <em>answered.</em></h2>
+    <div class="ncf">
+      <p><b>Did Fable leave subscriptions for good?</b> Anthropic says no &mdash; it plans to bring Fable back to plans when capacity allows. As of July 8, 2026, it&rsquo;s API-only, metered per token.</p>
+      <p><b>Is there a cheaper Fable?</b> No. Anyone selling one is selling something else. The price is the price; the variable is how much of your work actually needs it.</p>
+      <p><b>So is it worth it?</b> That&rsquo;s a per-workload question with a measurable answer. The menu below is the price; your traffic is the other half of the math.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE NEW ANTHROPIC MENU ============ -->
+<section class="block" id="menu">
+  <div class="wrap">
+    <p class="kicker">The bill &middot; July 7, 2026</p>
+    <h2 class="head">The new Anthropic <em>menu.</em></h2>
+    <p class="sub">On <b>July 7, 2026</b>, Fable 5 left Claude subscriptions. No plan covers it &mdash; it&rsquo;s <b>API-only</b> now, metered per token, at the top of the menu.</p>
+    <div class="pricetable" role="table" aria-label="Anthropic list prices, USD per million tokens">
+      <div class="pt-head" role="row">
+        <span role="columnheader">Model</span>
+        <span role="columnheader">In / Mtok</span>
+        <span role="columnheader">Out / Mtok</span>
+      </div>
+      <div class="pt-row hot first" role="row">
+        <div role="cell">
+          <div class="pt-name">Claude Fable 5</div>
+          <div class="pt-note">API-only as of 07.07.26 &mdash; no longer in subscriptions</div>
+        </div>
+        <div class="pt-cell num" role="cell">$10.00</div>
+        <div class="pt-cell num" role="cell">$50.00</div>
+      </div>
+      <div class="pt-row" role="row">
+        <div role="cell"><div class="pt-name">Claude Opus 4.8</div></div>
+        <div class="pt-cell num" role="cell">$5.00</div>
+        <div class="pt-cell num" role="cell">$25.00</div>
+      </div>
+      <div class="pt-row" role="row">
+        <div role="cell">
+          <div class="pt-name">Claude Sonnet 5</div>
+          <div class="pt-note">intro price through Aug 31, 2026 &mdash; $3.00 / $15.00 from Sept 1</div>
+        </div>
+        <div class="pt-cell num" role="cell">$2.00</div>
+        <div class="pt-cell num" role="cell">$10.00</div>
+      </div>
+      <div class="pt-row" role="row">
+        <div role="cell">
+          <div class="pt-name">Claude Haiku 4.5</div>
+          <div class="pt-note">value tier</div>
+        </div>
+        <div class="pt-cell num" role="cell">$1.00</div>
+        <div class="pt-cell num" role="cell">$5.00</div>
+      </div>
+    </div>
+    <p class="pt-src">List prices checked <b>July 7, 2026</b> &middot; source: Anthropic&rsquo;s published pricing page (platform.claude.com).</p>
+    <p class="finding">The market reaction wrote itself &mdash; <b>&ldquo;2&times; Opus.&rdquo;</b> The quieter question is the one that decides your bill: <b>how much of your usage is worth it?</b></p>
+  </div>
+</section>
+
+<!-- ============ NO CHEAPER FABLE ============ -->
+<section class="block" id="no-cheaper">
+  <div class="wrap">
+    <p class="kicker">Before you go hunting for a deal</p>
+    <h2 class="head">There is no <em>cheaper Fable.</em></h2>
+    <div class="ncf">
+      <p><b>There is no cheaper Fable.</b> Anyone selling you one is selling you something else &mdash; resold quota, a mystery key, a different model wearing the name. The price is the price.</p>
+      <p>The honest move isn&rsquo;t chasing a discount that can&rsquo;t exist. It&rsquo;s deciding <b>which of your work still needs Fable</b> &mdash; and moving the rest, with proof. Keep your provider. Keep your keys. Get a verdict per workload.</p>
+    </div>
+    <div class="midcta">
+      <a class="btn btn-accent btn-lg" href="#waitlist">Send us your AI bill <span class="arw">&rarr;</span></a>
+      <span class="note">Proxy, shadow and reports are $0 &middot; a KEEP verdict pays us nothing</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WAITLIST ============ -->
+<section class="block waitlist" id="waitlist">
+  <div class="wrap wl-box">
+    <p class="kicker">Live July 15</p>
+    <h2 class="head">Send us your AI bill.<br>We&rsquo;ll show you the <em>difference.</em></h2>
+
+    <form class="wl-form" id="wl-form" novalidate>
+      <input type="email" id="wl-email" name="email" placeholder="work email" autocomplete="email" required aria-label="Work email" aria-describedby="wl-error">
+      <input type="text" id="wl-company" name="company" placeholder="company (optional)" autocomplete="organization" aria-label="Company (optional)">
+      <select id="wl-spend" name="monthly_spend" aria-label="Your monthly AI spend (optional)">
+        <option value="" selected>your monthly AI spend (optional)</option>
+        <option value="Just subscriptions ($20&ndash;$200/mo)">Just subscriptions ($20&ndash;$200/mo)</option>
+        <option value="API &mdash; under $1,000/mo">API &mdash; under $1,000/mo</option>
+        <option value="API &mdash; $1,000&ndash;$10,000/mo">API &mdash; $1,000&ndash;$10,000/mo</option>
+        <option value="API &mdash; over $10,000/mo">API &mdash; over $10,000/mo</option>
+      </select>
+      <button class="btn btn-accent" type="submit" id="wl-btn">Join the waitlist <span class="arw">&rarr;</span></button>
+    </form>
+    <div class="wl-error" id="wl-error" role="alert">That doesn&rsquo;t look like an email &mdash; try again.</div>
+    <div class="wl-note" id="wl-note" role="status">We couldn&rsquo;t confirm your signup from here,
+    so we opened a pre-filled email in your mail app instead &mdash; <b>hit send and you&rsquo;re on the
+    list.</b> Nothing opened? Write to <a href="mailto:hello@unbiased.ai?subject=Waitlist">hello@unbiased.ai</a>.</div>
+
+    <div class="wl-success" id="wl-success" role="status">
+      <div class="big">You&rsquo;re on the list.</div>
+      <p>We&rsquo;ll write when unbiased.ai opens on July 15. First shadow runs go to the list in order.</p>
+    </div>
+
+    <p class="wl-micro">Join before July 15 &rarr; <b>$50 in credits</b> when we open &middot; keys encrypted, not logged &middot; <b>free until you flip Pareto to production</b></p>
+    <p class="wl-alt">Prefer email? Send your bill to <a href="mailto:hello@unbiased.ai?subject=Our%20AI%20bill">hello@unbiased.ai</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="wrap colophon">
+  <span>unbiased.ai &middot; a Circuit &amp; Chisel company &middot; independent &mdash; no vendor pays for placement.</span>
+  <span class="mono">Run &#8470;000 &middot; 07.02.26 &middot; <a href="https://bougie-atxp.github.io/unbiased-contest/">blind ledger &#8470;001&ndash;005 &nearr;</a></span>
+  <nav class="colo-links" aria-label="More from unbiased.ai">
+    <a href="../">Home</a>
+    <a href="../fable/">Fable 5 pricing</a>
+    <a href="../api-pricing/">API pricing</a>
+    <a href="../ai-gateway/">AI gateway</a>
+    <a href="../openrouter-alternative/">OpenRouter alternative</a>
+    <a href="../cheapest-llm-api/">Cheapest LLM API</a>
+  </nav>
+</footer>
+
+<script src="../assets/receipts.js"></script>
+<script>
+  // ---- Carousel: reads window.RECEIPTS; hides itself if pairs empty/missing.
+  (function(){
+    var sec = document.getElementById('receipts');
+    if (!sec) return;
+    var R = window.RECEIPTS;
+    var pairs = (R && Array.isArray(R.pairs)) ? R.pairs : [];
+    if (!pairs.length) { sec.parentNode.removeChild(sec); return; }
+    sec.hidden = false;
+    var row = document.getElementById('chip-row');
+    var promptEl = document.getElementById('car-prompt');
+    var stage = document.getElementById('car-stage');
+    function money(c){ return (typeof c === 'number' && isFinite(c)) ? '$' + c.toFixed(4) : String(c || ''); }
+    function lat(v){ if (v == null || v === '') return ''; return (typeof v === 'number') ? Math.round(v) + 's' : String(v); }
+    function col(role, side, pair){
+      var d = pair[side] || {};
+      var wrap = document.createElement('div');
+      wrap.className = 'ans';
+      var hd = document.createElement('div'); hd.className = 'ans-hd';
+      var tag = document.createElement('span'); tag.className = 'role'; tag.textContent = role;
+      hd.appendChild(tag);
+      var m = document.createElement('span'); m.className = 'm';
+      m.textContent = d.model || d.label || (typeof R[side] === 'string' ? R[side] : '');
+      hd.appendChild(m);
+      if (d.cost != null) {
+        var cp = document.createElement('span'); cp.className = 'pill cost num';
+        cp.textContent = money(d.cost); hd.appendChild(cp);
+      }
+      var l = lat(d.latency != null ? d.latency : d.latencyS);
+      if (l) { var lp = document.createElement('span'); lp.className = 'pill num'; lp.textContent = l; hd.appendChild(lp); }
+      var body = document.createElement('div'); body.className = 'ans-body';
+      body.textContent = d.answer || d.text || '';
+      wrap.appendChild(hd); wrap.appendChild(body);
+      var more = document.createElement('button');
+      more.type = 'button'; more.className = 'more'; more.textContent = 'Show more'; more.hidden = true;
+      more.addEventListener('click', function(){
+        var open = wrap.classList.toggle('open');
+        more.textContent = open ? 'Show less' : 'Show more';
+      });
+      wrap.appendChild(more);
+      requestAnimationFrame(function(){
+        if (body.scrollHeight > body.clientHeight + 2) more.hidden = false;
+      });
+      return wrap;
+    }
+    var chips = [];
+    function select(i){
+      chips.forEach(function(c, j){ c.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+      var p = pairs[i] || {};
+      promptEl.textContent = p.prompt ? '“' + p.prompt + '”' : '';
+      stage.innerHTML = '';
+      stage.appendChild(col('Frontier', 'frontier', p));
+      stage.appendChild(col('Value', 'value', p));
+    }
+    pairs.forEach(function(p, i){
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'chip';
+      b.textContent = p.label || p.short || ('Prompt ' + (i + 1));
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function(){ select(i); });
+      row.appendChild(b); chips.push(b);
+    });
+    select(0);
+  })();
+
+  // ---- Savings band: bill/2, rounded. Approved line only.
+  (function(){
+    var bill = document.getElementById('calc-bill');
+    var out = document.getElementById('calc-out');
+    if (!bill || !out) return;
+    bill.addEventListener('input', function(){
+      var v = parseFloat(bill.value);
+      if (!isFinite(v) || v <= 0) { out.classList.remove('on'); out.innerHTML = ''; return; }
+      var n = Math.round(v / 2);
+      out.innerHTML = '&asymp; <b>$' + n.toLocaleString('en-US') + '/mo back</b> if everything MOVEs &mdash; ' +
+        'Pareto lists at about half frontier price. Run &#8470;000 found passing grades as low as ' +
+        '1/39th the price; your report may find more.';
+      out.classList.add('on');
+    });
+  })();
+
+  // ---- Waitlist capture -> PostHog (project: Unbiased / 501667) ---------
+  // Success is only shown on a confirmed 2xx from the capture endpoint.
+  var PH_KEY = 'phc_wTihQBGg3xi4BCZyWEGRMeMqDk4gzbeMmYWQX7L2bZGn';
+  var WAITLIST_ENDPOINT = 'https://us.i.posthog.com/i/v0/e/';
+  var PAGE_VARIANT = 'seo-fable-worth-it';
+
+  var LS_KEY = 'unbiased_waitlist';
+  var sec = document.getElementById('waitlist');
+  var form = document.getElementById('wl-form');
+  var emailEl = document.getElementById('wl-email');
+  var companyEl = document.getElementById('wl-company');
+  var spendEl = document.getElementById('wl-spend');
+  var errEl = document.getElementById('wl-error');
+  var noteEl = document.getElementById('wl-note');
+  var btn = document.getElementById('wl-btn');
+  var btnLabel = btn.innerHTML;
+
+  function showSuccess(){
+    sec.classList.add('done');
+    errEl.style.display = 'none';
+    noteEl.style.display = 'none';
+  }
+
+  // Restore the success state only if a delivery was actually confirmed.
+  try {
+    var saved = JSON.parse(localStorage.getItem(LS_KEY) || 'null');
+    if (saved && saved.delivered) showSuccess();
+  } catch (e) {}
+
+  function remember(email){
+    try { localStorage.setItem(LS_KEY, JSON.stringify({ email: email, delivered: true, ts: Date.now() })); } catch (e) {}
+  }
+
+  form.addEventListener('submit', async function(ev){
+    ev.preventDefault();
+    var email = (emailEl.value || '').trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      errEl.style.display = 'block';
+      emailEl.setAttribute('aria-invalid', 'true');
+      return;
+    }
+    errEl.style.display = 'none';
+    noteEl.style.display = 'none';
+    emailEl.setAttribute('aria-invalid', 'false');
+    btn.disabled = true;
+    btn.textContent = 'Joining…';
+
+    var delivered = false;
+    if (WAITLIST_ENDPOINT) {
+      try {
+        var res = await fetch(WAITLIST_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            api_key: PH_KEY,
+            event: 'waitlist_signup',
+            distinct_id: (window.posthog && posthog.get_distinct_id) ? posthog.get_distinct_id() : email,
+            properties: {
+              email: email,
+              source: 'unbiased.ai',
+              variant: PAGE_VARIANT,
+              company: (companyEl.value || '').trim(),
+              monthly_spend: spendEl.value || '',
+              $current_url: location.href,
+              $set: { email: email }
+            },
+            timestamp: new Date().toISOString()
+          })
+        });
+        delivered = res.ok;
+      } catch (e) { delivered = false; }
+    }
+
+    btn.disabled = false;
+    btn.innerHTML = btnLabel;
+
+    if (delivered) {
+      // Success is only claimed on a confirmed 2xx.
+      remember(email);
+      showSuccess();
+      if (typeof gtag === 'function') {
+        try { gtag('event', 'waitlist_signup', { variant: PAGE_VARIANT }); } catch (e) {}
+        try { gtag('event', 'conversion', { send_to: 'AW-17949670161/TYHGCOPIw8wcEJH2iO9C' }); } catch (e) {}
+      }
+    } else {
+      // Honest fallback: open a pre-filled email, keep the form visible,
+      // and never show a success state we can't back.
+      window.location.href = 'mailto:hello@unbiased.ai?subject=' +
+        encodeURIComponent('Waitlist: ' + email) + '&body=' +
+        encodeURIComponent('Add me to the unbiased.ai waitlist: ' + email);
+      noteEl.style.display = 'block';
+    }
+  });
+</script>
+
+</body>
+</html>
