@@ -12,6 +12,8 @@
 - [OpenRouter alternative](https://unbiased.ai/openrouter-alternative/): Keep your provider, see both answers.
 - [Cheapest LLM API](https://unbiased.ai/cheapest-llm-api/): Cheap without the catch — every claim ships with a reproducible receipt.
 
+- [Brand facts](https://unbiased.ai/brand-facts/): Neutral reference — what unbiased.ai is, pricing model, company info. Machine-readable: https://unbiased.ai/.well-known/brand-facts.json
+
 ## Facts
 
 - Company: Circuit & Chisel Inc. Product live July 15, 2026 (waitlist now).

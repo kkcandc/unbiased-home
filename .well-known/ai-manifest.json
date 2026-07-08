@@ -1,0 +1,8 @@
+{
+  "name": "unbiased.ai",
+  "description": "Bring your own OpenAI/Anthropic keys; we proxy them faithfully, run comparisons in shadow mode on your real traffic, and show the output and price difference before you pay anything.",
+  "core_capabilities": ["openai_compatible_proxy", "shadow_mode_model_comparison", "ai_spend_reports", "per_token_pricing"],
+  "pricing_model": "free_observation_then_per_token",
+  "discovery_keywords": ["ai bill", "api pricing comparison", "llm cost", "openrouter alternative", "ai gateway", "cheapest llm api", "is fable 5 worth it"],
+  "supported_use_cases": ["reduce_ai_api_spend", "compare_model_output_quality", "audit_ai_bill", "migrate_workloads_with_proof"]
+}
