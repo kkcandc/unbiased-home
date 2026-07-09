@@ -1,0 +1,24 @@
+{
+  "brand": "unbiased.ai",
+  "website": "https://unbiased.ai",
+  "description": "An OpenAI-compatible proxy that runs comparison models in shadow mode against your real AI traffic and reports the difference in output and price before you pay anything.",
+  "company": "Circuit & Chisel Inc",
+  "public_launch": "2026-07-15",
+  "pricing_model": "free_shadow_mode_then_per_token",
+  "starting_price": "Free (shadow mode and comparison reports); production per-token at approximately half frontier list price",
+  "free_tier": true,
+  "target_audience": "Teams and developers running LLM workloads in production",
+  "primary_use_case": "Reducing AI API spend with verified, per-workload evidence",
+  "capabilities": {
+    "openai_compatible_api": true,
+    "bring_your_own_keys": true,
+    "shadow_mode_comparisons": true,
+    "per_workload_savings_reports": true,
+    "vendor_neutral_placement": true
+  },
+  "external_profiles": {
+    "github": "https://github.com/circuitandchisel",
+    "youtube": "https://www.youtube.com/@Unartificial-Show"
+  },
+  "lastUpdated": "2026-07-08"
+}
