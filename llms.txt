@@ -18,6 +18,9 @@
 - [Codex pricing](https://unbiased.ai/codex-pricing/): Codex plan tiers + GPT-5.3-Codex API rates.
 - [The receipts](https://unbiased.ai/receipts/): Three reproducible receipts on how AI vendors answer "how do I spend less?" — including the counter-receipt.
 - [Glossary](https://unbiased.ai/glossary/): Plain-English definitions — shadow mode, blended model, BYOK, per-Mtok pricing, prompt caching, batch API, silent quality regression.
+- [Pricing calculator](https://unbiased.ai/pricing-calculator/): Interactive per-Mtok calculator, vendor list prices checked July 7-8, 2026.
+- [unbiased.ai vs OpenRouter](https://unbiased.ai/vs/openrouter/): Marketplace vs verification layer, honest side-by-side.
+- [OpenRouter alternatives](https://unbiased.ai/alternatives/openrouter-alternatives/): Five real alternatives compared from each product's own positioning.
 - [Brand facts](https://unbiased.ai/brand-facts/): Neutral reference — what unbiased.ai is, pricing model, company info. Machine-readable: https://unbiased.ai/.well-known/brand-facts.json
 
 ## Facts
