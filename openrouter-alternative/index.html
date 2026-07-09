@@ -21,7 +21,7 @@
   });
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6V6GYFE5SE"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6V6GYFE5SE');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6V6GYFE5SE');gtag('config','AW-17949670161');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap">
@@ -604,6 +604,7 @@ h2.head em{font-style:italic}
       showSuccess();
       if (typeof gtag === 'function') {
         try { gtag('event', 'waitlist_signup', { variant: PAGE_VARIANT }); } catch (e) {}
+        try { gtag('event', 'conversion', { send_to: 'AW-17949670161/TYHGCOPIw8wcEJH2iO9C' }); } catch (e) {}
       }
     } else {
       // Honest fallback: open a pre-filled email, keep the form visible,
