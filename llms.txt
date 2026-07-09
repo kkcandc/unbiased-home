@@ -14,6 +14,10 @@
 
 - [Claude pricing](https://unbiased.ai/claude-pricing/): Claude plans + API rates + limits, checked July 8, 2026.
 - [Claude Code limits](https://unbiased.ai/claude-code-limits/): How usage allowances work and what actually helps.
+- [ChatGPT pricing](https://unbiased.ai/chatgpt-pricing/): ChatGPT plans + OpenAI API rates, checked July 8, 2026.
+- [Codex pricing](https://unbiased.ai/codex-pricing/): Codex plan tiers + GPT-5.3-Codex API rates.
+- [The receipts](https://unbiased.ai/receipts/): Three reproducible receipts on how AI vendors answer "how do I spend less?" — including the counter-receipt.
+- [Glossary](https://unbiased.ai/glossary/): Plain-English definitions — shadow mode, blended model, BYOK, per-Mtok pricing, prompt caching, batch API, silent quality regression.
 - [Brand facts](https://unbiased.ai/brand-facts/): Neutral reference — what unbiased.ai is, pricing model, company info. Machine-readable: https://unbiased.ai/.well-known/brand-facts.json
 
 ## Facts
